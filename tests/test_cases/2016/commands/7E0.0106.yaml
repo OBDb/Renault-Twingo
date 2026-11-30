@@ -4,5 +4,5 @@ test_cases:
     SHRTFT1: -75
   response: '7E803410620'
 - expected_values:
-    SHRTFT1: 61.71875
-  response: 7E8034106CF
+    SHRTFT1: 72.65625
+  response: 7E8034106DD
