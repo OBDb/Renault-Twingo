@@ -1,9 +1,9 @@
 command_id: 7E0.0124
 test_cases:
 - expected_values:
-    LAMBDA11_VOLT: 0.77002
+    LAMBDA11_VOLT: 0.7439
     O2S11_VOLT: 0
-  response: '7E806412462900000'
+  response: 7E80641245F380000
 - expected_values:
     LAMBDA11_VOLT: 0.95312
     O2S11_VOLT: 0
