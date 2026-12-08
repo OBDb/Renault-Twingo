@@ -29,7 +29,7 @@
   ]},
 { "hdr": "740", "din": "C0", "cmd": {"22": "4B04"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
-    {"id": "TWINGO_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TWINGO_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "740", "din": "C0", "cmd": {"22": "4B06"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
@@ -181,7 +181,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2003"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
-    {"id": "TWINGO_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TWINGO_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2005"}, "freq": 5, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
@@ -854,7 +854,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "A7"}, "freq": 5,
   "signals": [
-    {"id": "TWINGO_RPM",                 "path": "Movement",     "fmt": {            "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm"     }, "name": "Engine speed"},
+    {"id": "TWINGO_RPM",                 "path": "Movement",     "fmt": {            "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm"     }, "name": "Engine speed",          "suggestedMetric": "engineSpeed"},
     {"id": "TWINGO_GEARBOX_INPUT_2_SPD", "path": "Transmission", "fmt": {"bix": 32,  "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm"     }, "name": "Gearbox input 2 speed"},
     {"id": "TWINGO_CLU_1_T",             "path": "Transmission", "fmt": {"bix": 64,  "len": 16, "max": 8191,  "min": -8192,  "div": 4, "sign": true, "unit": "celsius" }, "name": "Clutch 1 temperature"},
     {"id": "TWINGO_CLU_2_T",             "path": "Transmission", "fmt": {"bix": 80,  "len": 16, "max": 8191,  "min": -8192,  "div": 4, "sign": true, "unit": "celsius" }, "name": "Clutch 2 temperature"},
@@ -876,7 +876,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "0004"}, "freq": 0.25,
   "signals": [
-    {"id": "TWINGO_RPM_7E1", "path": "Movement", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
+    {"id": "TWINGO_RPM_7E1", "path": "Movement", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "0005"}, "freq": 30,
   "signals": [
@@ -1032,7 +1032,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "004C"}, "freq": 0.25,
   "signals": [
-    {"id": "TWINGO_VSS_7E1", "path": "Movement", "fmt": { "len": 16, "max": 511, "min": -511, "mul": 781, "div": 50000, "sign": true, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TWINGO_VSS_7E1", "path": "Movement", "fmt": { "len": 16, "max": 511, "min": -511, "mul": 781, "div": 50000, "sign": true, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "004D"}, "freq": 0.25,
   "signals": [
@@ -1177,7 +1177,7 @@
   ]},
 { "hdr": "7E4", "rax": "7EC", "din": "C0", "dbg": true, "cmd": {"22": "2003"}, "freq": 0.25,
   "signals": [
-    {"id": "TWINGO_VSS_7E4", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "TWINGO_VSS_7E4", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E4", "rax": "7EC", "din": "C0", "dbg": true, "cmd": {"22": "2005"}, "freq": 5,
   "signals": [
