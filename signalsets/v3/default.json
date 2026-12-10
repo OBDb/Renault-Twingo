@@ -191,7 +191,7 @@
   "signals": [
     {"id": "TWINGO_ESTIMATED_EOT", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Estimated engine oil temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dbg": true, "cmd": {"22": "2008"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "2008"}, "freq": 5, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
     {"id": "TWINGO_FUEL_T", "path": "Fuel", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
